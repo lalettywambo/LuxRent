@@ -1,0 +1,79 @@
+/*p {
+        font-family: Arial, Helvetica, sans-serif;
+        color:white;
+        font-style: italic;
+    }
+
+body{
+    background-color: black; 
+    color:darkgrey;
+}
+h1 {
+    color: plum;
+}
+h2 {
+    color: plum;
+}
+h3{
+    color: plum;
+}
+img {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+}*/
+
+/* Types of CSS Selectors*/
+/* Universal Seletor */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+/* element selector*/
+
+button{
+    padding:8px;
+    background-color: black;
+    color: white;
+    margin: 4px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* Class Selector */
+.container {
+    border: 1px solid red;
+    width: 500px;
+    height: 200px;
+    background-color: azure;
+}
+
+.logo-text {
+    color:yellow ;
+    font: bold;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* Id Selectors*/
+#portfolio{
+    border: 4px dotted green;
+}
+
+/* Attribute Selector */
+a[href] {
+    color: black;
+}
+
+/* Descendant selector*/
+
+div h4 {
+    color: red
+}
+/* Child Selector*/
+div > p {
+    color: green;
+}
